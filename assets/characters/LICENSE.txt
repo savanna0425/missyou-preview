@@ -1,0 +1,16 @@
+Characters: VRoid official HairSample_Male, HairSample_Female and AvatarSample_A,
+by VRoid Project / pixiv. These characters do not represent television participants.
+
+HairSample_Male and HairSample_Female: CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://vroid.pixiv.help/hc/en-us/articles/4402614652569-Do-VRoid-Studio-s-sample-models-come-with-conditions-of-use
+
+AvatarSample_A: NOT CC0. Copyright remains with the original rights holder.
+Use is subject to the official sample conditions:
+https://vroid.pixiv.help/hc/en-us/articles/4402394424089-VRoidPreset-A-Z
+Do not relabel it CC0, sell its data, use its data in character-creation
+services, or imply pixiv endorses this product.
+
+The web versions retain original geometry, hair, clothes, textures and
+skinning. Texture resolution was reduced; runtime poses and expressions
+provide sitting, walking, blinking and speaking.
