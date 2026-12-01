@@ -9,6 +9,8 @@
 
 网页版本保留原模型的几何、服装与骨骼，降低了嵌入纹理分辨率，并使用运行时姿态与表情。
 
+首次进入使用较小的纹理，随后加载原有网页版的清晰纹理；人物几何、服装、骨骼和表情保持一致。分阶段加载产生的纹理文件沿用对应原素材的使用条件。
+
 ## 环境
 
 岩石扫描、树木、灌木与材质来自 [Poly Haven](https://polyhaven.com/)，使用 [CC0](https://polyhaven.com/license)。包括 fir_sapling_medium、shrub_03、coastal_cliff_02、namaqualand_cliff_02、wood_floor 与 rock_01，以及山石、皮革、织物和草地材质。网页版本对模型进行了简化、裁切或几何转换，并生成树冠图集。地形和建筑为艺术化重建。
